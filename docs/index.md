@@ -9,12 +9,12 @@ Automated weekly digest of Claude Code ecosystem updates, community tools, and r
 
 ## Latest Digest
 
-**[20 Dec 2026](digests/2026-12-20)** — View the latest digest.
+**[27 Dec 2026](digests/2026-12-27)** — View the latest digest.
 
 ## Recent
 
+- [27 Dec 2026](digests/2026-12-27)
 - [20 Dec 2026](digests/2026-12-20)
 - [13 Dec 2026](digests/2026-12-13)
-- [06 Dec 2026](digests/2026-12-06)
 
 [Browse the full archive →](archive)
